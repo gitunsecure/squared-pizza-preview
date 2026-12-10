@@ -48,7 +48,7 @@ export const MENU_ITEMS = [
     id: 'meats',
     category: 'squares',
     name: 'Meats! Square',
-    badge: '4 Meat Load',
+    badge: '4 Meats',
     price: 30,
     image: './assets/images/lilly/lilly-meats.jpg',
     description: 'Pepperoni, Italian sausage, thick cut bacon, black forest ham.',
@@ -92,7 +92,7 @@ export const MENU_ITEMS = [
     name: 'Single Pepperoni Square',
     price: 8,
     image: './assets/images/lilly/lilly-single-pep.jpg',
-    description: 'One crispy corner square loaded with cupped Midwest pepperoni.',
+    description: 'One crispy corner square topped with cupped Midwest pepperoni.',
     tags: [],
   },
   {
