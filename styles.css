@@ -7,12 +7,13 @@
   --ink-soft: #545b64;
   --ink-on-dark: #f5f5f3;
   --ink-on-dark-muted: #b0b8c3;
-  --red: #d62229;
-  --red-hover: #b81b21;
-  --frico: #f2b400;
-  --frico-deep: #c99200;
-  --green: #1d7a3e;
-  --green-soft: #eaf6ee;
+  --red: #ed002b;
+  --red-hover: #c70024;
+  --orange: #ff9a00;
+  --frico: #ffc200;
+  --frico-deep: #ff9a00;
+  --green: #349946;
+  --green-soft: #eaf6ed;
   --line: #e8e8e4;
   --line-dark: rgba(255, 255, 255, 0.12);
 
@@ -121,12 +122,12 @@ h4 {
 .btn--red {
   background: var(--red);
   color: #ffffff;
-  box-shadow: 0 6px 20px rgba(214, 34, 41, 0.24);
+  box-shadow: 0 6px 20px rgba(237, 0, 43, 0.24);
 }
 
 .btn--red:hover {
   background: var(--red-hover);
-  box-shadow: 0 10px 26px rgba(214, 34, 41, 0.34);
+  box-shadow: 0 10px 26px rgba(237, 0, 43, 0.34);
 }
 
 .btn--frico {
@@ -199,8 +200,8 @@ h4 {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #37d65b;
-  box-shadow: 0 0 8px rgba(55, 214, 91, 0.7);
+  background: var(--green);
+  box-shadow: 0 0 8px rgba(52, 153, 70, 0.75);
 }
 
 .beacon-dot--closed {
@@ -217,6 +218,19 @@ h4 {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
+}
+
+.site-header::after {
+  content: '';
+  display: block;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--red) 0% 25%,
+    var(--orange) 25% 50%,
+    var(--frico) 50% 75%,
+    var(--green) 75% 100%
+  );
 }
 
 .nav-bar {
@@ -858,7 +872,7 @@ h4 {
 }
 
 .stars {
-  color: var(--frico);
+  color: var(--orange);
   letter-spacing: 0.1em;
   font-size: 1rem;
   margin-bottom: 0.65rem;

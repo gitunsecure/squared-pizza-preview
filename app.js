@@ -277,7 +277,8 @@ async function loadReviews() {
   if (!el) return;
 
   let reviews = FALLBACK_REVIEWS;
-  if (window.location.protocol.startsWith('http')) {
+  const isProdHost = window.location.hostname.endsWith('squared-pizza.com');
+  if (isProdHost) {
     try {
       const res = await fetch(SITE_CONFIG.reviewsApiUrl);
       if (res.ok) {
