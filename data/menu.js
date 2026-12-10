@@ -51,7 +51,7 @@ export const MENU_ITEMS = [
     badge: '4 Meats',
     price: 30,
     image: './assets/images/lilly/lilly-meats.jpg',
-    description: 'Pepperoni, Italian sausage, thick cut bacon, black forest ham.',
+    description: 'Pepperoni, Italian sausage, bacon, black forest ham.',
     tags: ['gf-option'],
     bestseller: true,
   },
